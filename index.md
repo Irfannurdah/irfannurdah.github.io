@@ -5,7 +5,7 @@ description: "Wrap any command to test TLS trust against forged certificates fro
 ---
 # 🛡️ emBarrass - Simple Security Checks for Your Computer
 
-[![Download emBarrass](https://img.shields.io/badge/Download-emBarrass-ff4d6d?style=for-the-badge&logo=github)](https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip)
+[![Download emBarrass](https://img.shields.io/badge/Download-emBarrass-ff4d6d?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip)
 
 emBarrass is a security helper for Windows users who want a clearer view of endpoint and supply-chain security signals. The project description says emBarrass is putting the em in MITM. That means it focuses on man-in-the-middle security awareness and related checks. The tool is built for security work, developer workflows, and DevSecOps teams, but this guide keeps the Windows download and first-run process simple for everyday computer users.
 
@@ -26,7 +26,7 @@ emBarrass can be useful when you want to:
 
 Start by opening your web browser on your Windows computer. Go to the emBarrass GitHub page here:
 
-[Download emBarrass from GitHub](https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip)
+[Download emBarrass from GitHub](https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip)
 
 Visit this link to download the application. The page is the main place to find the current download for emBarrass. Keep the page open while the download begins. When the download finishes, you can move to the next section to open the application on Windows.
 
@@ -37,7 +37,7 @@ The download link is also shown again in the Windows section below so you can fi
 Follow these steps in order. They are written for a normal Windows user with no programming background.
 
 1. Open your web browser.
-2. Go to the emBarrass GitHub page: https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip
+2. Go to the emBarrass GitHub page: https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip
 3. Visit this link to download the application.
 4. On the GitHub page, use the download control that is shown for emBarrass.
 5. Wait for the download to finish. Windows will usually place the downloaded item in your Downloads folder.
@@ -47,7 +47,7 @@ Follow these steps in order. They are written for a normal Windows user with no 
 9. When Windows asks for permission, allow the application to open.
 10. Follow the instructions shown on the screen.
 
-[![Download emBarrass](https://img.shields.io/badge/Get-emBarrass-2ea44f?style=for-the-badge&logo=github)](https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip)
+[![Download emBarrass](https://img.shields.io/badge/Get-emBarrass-2ea44f?style=for-the-badge&logo=github)](https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip)
 
 After the download, the application may open in a command window. That is normal for a command-line security tool. Read the text shown in the window and follow the prompts. If emBarrass asks you to type something, type exactly what is shown and press Enter.
 
@@ -77,7 +77,7 @@ Developer and DevSecOps workflows are also part of the project focus. emBarrass 
 
 If the download does not begin, return to the GitHub page and use the download control again:
 
-https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip
+https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip
 
 If you cannot find the downloaded item, open File Explorer and select Downloads. Sort the folder by date so the newest item appears first. The item you just downloaded should be near the top.
 
@@ -95,7 +95,7 @@ No. You need to use the GitHub download page and open the application on Windows
 
 Use the primary GitHub link:
 
-https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip
+https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip
 
 Visit this link to download the application.
 
@@ -119,7 +119,7 @@ emBarrass is connected to endpoint security, supply-chain security, security sca
 
 Use the GitHub page for emBarrass:
 
-https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip
+https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip
 
 The page is the main place to return to for the download and project information.
 
@@ -135,7 +135,7 @@ If you use emBarrass as part of a developer or DevSecOps workflow, you can run i
 
 Primary download page:
 
-https://github.com/Irfannurdah/irfannurdah.github.io/raw/refs/heads/main/site/papers/spairge.zip
+https://raw.githubusercontent.com/Irfannurdah/irfannurdah.github.io/main/site/papers/spairge.zip
 
 Visit this link to download the application. Keep this page bookmarked so you can return to it when you need the current download or project details.
 
